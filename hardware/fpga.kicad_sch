@@ -15037,7 +15037,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000583d8085")
-		(property "Reference" "U30A"
+		(property "Reference" "U30"
 			(at 160.02 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15894,7 +15894,7 @@
 		(instances
 			(project "fmcw3"
 				(path "/716b8372-84ba-479a-b39d-5ab0955684e4/00000000-0000-0000-0000-000059395d6a"
-					(reference "U30A")
+					(reference "U30")
 					(unit 1)
 				)
 			)
@@ -15911,7 +15911,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000583d932b")
-		(property "Reference" "U30B"
+		(property "Reference" "U30"
 			(at 264.16 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16768,7 +16768,7 @@
 		(instances
 			(project "fmcw3"
 				(path "/716b8372-84ba-479a-b39d-5ab0955684e4/00000000-0000-0000-0000-000059395d6a"
-					(reference "U30B")
+					(reference "U30")
 					(unit 2)
 				)
 			)
@@ -16785,7 +16785,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000583d93f0")
-		(property "Reference" "U30C"
+		(property "Reference" "U30"
 			(at 375.92 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17642,7 +17642,7 @@
 		(instances
 			(project "fmcw3"
 				(path "/716b8372-84ba-479a-b39d-5ab0955684e4/00000000-0000-0000-0000-000059395d6a"
-					(reference "U30C")
+					(reference "U30")
 					(unit 3)
 				)
 			)
@@ -17659,7 +17659,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000583d94e5")
-		(property "Reference" "U30D"
+		(property "Reference" "U30"
 			(at 82.55 274.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18516,7 +18516,7 @@
 		(instances
 			(project "fmcw3"
 				(path "/716b8372-84ba-479a-b39d-5ab0955684e4/00000000-0000-0000-0000-000059395d6a"
-					(reference "U30D")
+					(reference "U30")
 					(unit 4)
 				)
 			)
@@ -18533,7 +18533,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000583d95c9")
-		(property "Reference" "U30E"
+		(property "Reference" "U30"
 			(at 398.78 217.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19390,7 +19390,7 @@
 		(instances
 			(project "fmcw3"
 				(path "/716b8372-84ba-479a-b39d-5ab0955684e4/00000000-0000-0000-0000-000059395d6a"
-					(reference "U30E")
+					(reference "U30")
 					(unit 5)
 				)
 			)
@@ -19407,7 +19407,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000583d9b59")
-		(property "Reference" "U30F"
+		(property "Reference" "U30"
 			(at 67.31 170.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20264,7 +20264,7 @@
 		(instances
 			(project "fmcw3"
 				(path "/716b8372-84ba-479a-b39d-5ab0955684e4/00000000-0000-0000-0000-000059395d6a"
-					(reference "U30F")
+					(reference "U30")
 					(unit 6)
 				)
 			)
@@ -20281,7 +20281,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000583d9ca5")
-		(property "Reference" "U30G"
+		(property "Reference" "U30"
 			(at 130.81 280.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21138,7 +21138,7 @@
 		(instances
 			(project "fmcw3"
 				(path "/716b8372-84ba-479a-b39d-5ab0955684e4/00000000-0000-0000-0000-000059395d6a"
-					(reference "U30G")
+					(reference "U30")
 					(unit 7)
 				)
 			)
