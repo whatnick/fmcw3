@@ -571,9 +571,9 @@
 		(uuid "77a09c40-5bbd-47b1-8e97-5ad59b2542b8")
 	)
 	(embedded_fonts no)
-	(model "${KISYS3DMOD}/Pin_Headers.3dshapes/Pin_Header_Straight_2x04_Pitch2.54mm_SMD.wrl"
+	(model "${KIPRJMOD}/models/step/PinHeader_2x04_P2.54mm_Vertical_SMD.step"
 		(offset
-			(xyz 0 0 0)
+			(xyz 0.0000 0.0000 0.0000)
 		)
 		(scale
 			(xyz 1 1 1)

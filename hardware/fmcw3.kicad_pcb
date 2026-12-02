@@ -404,6 +404,17 @@
 			(uuid "22f7399f-a71b-4de3-967c-d93d820d27c4")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/WSON-6_1.5x1.5mm_P0.5mm.step"
+			(offset
+				(xyz 0.7167 -0.5000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:XFDFN-6"
 		(layer "F.Cu")
@@ -600,6 +611,17 @@
 			(uuid "b2eb6b89-5992-46d5-8aa5-76777c0ab761")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/WSON-6_1.5x1.5mm_P0.5mm.step"
+			(offset
+				(xyz 0.7167 -0.5000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:VQFN-24"
 		(layer "F.Cu")
@@ -1074,6 +1096,17 @@
 			(uuid "bff43e65-9ed6-4b66-b9c9-1e267f69e33d")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm.step"
+			(offset
+				(xyz 0.0000 -0.0004 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "fmcw3:VFQFN-24"
 		(layer "F.Cu")
@@ -1528,6 +1561,17 @@
 			(uuid "24e743f8-a44e-4a00-83df-062f31dc3c4f")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm.step"
+			(offset
+				(xyz 0.0000 -0.0004 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "fmcw3:VFQFN-24"
 		(layer "F.Cu")
@@ -1982,6 +2026,17 @@
 			(uuid "905ebff0-7cca-4110-85d0-c616fdc64418")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm.step"
+			(offset
+				(xyz 0.0000 -0.0004 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "fmcw3:VFQFN-24"
 		(layer "F.Cu")
@@ -2436,6 +2491,17 @@
 			(uuid "82635c93-5e1b-4eb5-a13c-e3b0765b7bb1")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm.step"
+			(offset
+				(xyz 0.0000 -0.0004 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "fmcw3:USB_MICRO"
 		(layer "F.Cu")
@@ -2614,6 +2680,17 @@
 			(uuid "fba56937-f0f3-4efc-af88-11982e3a1c4e")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/USB_Micro-B_Molex_47346-0001.step"
+			(offset
+				(xyz 0.0000 -1.4600 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:TP_1.00"
 		(layer "F.Cu")
@@ -3265,6 +3342,17 @@
 			(uuid "40c6ad92-b39b-4a1d-9418-2b8d51c76e73")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/Bourns_SRR6040A.step"
+			(offset
+				(xyz 0.0000 0.0000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:SRR6040A"
 		(layer "F.Cu")
@@ -3428,6 +3516,17 @@
 			(uuid "7c2fb521-4a7c-402e-bcf3-fadc690e7958")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/Bourns_SRR6040A.step"
+			(offset
+				(xyz 0.0000 0.0000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:SRR6040A"
 		(layer "F.Cu")
@@ -3591,6 +3690,17 @@
 			(uuid "71a9851a-e969-41b3-8c11-929a21938770")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/Bourns_SRR6040A.step"
+			(offset
+				(xyz 0.0000 0.0000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:SOT-416"
 		(layer "F.Cu")
@@ -3751,6 +3861,17 @@
 			(uuid "71e42b15-2e35-49d5-8db8-e6c6f222dad9")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/SOT-416_EMT3.step"
+			(offset
+				(xyz 0.0000 0.0000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:SOT-23-6"
 		(layer "F.Cu")
@@ -3953,15 +4074,15 @@
 			(uuid "7b28bb43-8bf6-4028-bdf3-e733d12310d1")
 		)
 		(embedded_fonts no)
-		(model "smd/SOT23_6.wrl"
+		(model "${KIPRJMOD}/models/step/SOT-23-6.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
-				(xyz 0.11 0.11 0.11)
+				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 0 0 90)
 			)
 		)
 	)
@@ -4179,6 +4300,17 @@
 			(uuid "e00c3290-939c-4b07-9110-c7ee4057484c")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/SOT-23-5.step"
+			(offset
+				(xyz 0.9500 1.2675 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "fmcw3:SOT-23-5"
 		(layer "F.Cu")
@@ -4394,6 +4526,17 @@
 			(uuid "dae66f29-eff5-4422-85e9-2a7fccb36d97")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/SOT-23-5.step"
+			(offset
+				(xyz 0.9500 1.2675 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "fmcw3:SOT-23-5"
 		(layer "F.Cu")
@@ -4607,6 +4750,17 @@
 			(uuid "5037fb67-091a-498d-97f4-52f71e79549e")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/SOT-23-5.step"
+			(offset
+				(xyz 0.9500 1.2675 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "fmcw3:SOT-23-5"
 		(layer "F.Cu")
@@ -4821,6 +4975,17 @@
 			(uuid "5d2ec072-ff4d-4f86-abbc-d2f279f70213")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/SOT-23-5.step"
+			(offset
+				(xyz 0.9500 1.2675 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "fmcw3:SON-10_2.5x2.5mm"
 		(layer "F.Cu")
@@ -5105,6 +5270,17 @@
 			(uuid "d432537b-51e6-4816-b6b5-ce11fea6cf6d")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm.step"
+			(offset
+				(xyz 0.0000 0.0000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:SON-10_2.5x2.5mm"
 		(layer "F.Cu")
@@ -5389,6 +5565,17 @@
 			(uuid "8b4a1798-8ec0-455c-83dd-87b694da97f1")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm.step"
+			(offset
+				(xyz 0.0000 0.0000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:SON-10_2.5x2.5mm"
 		(layer "F.Cu")
@@ -5673,6 +5860,17 @@
 			(uuid "95b90b13-1b26-4b89-b7f7-4ac02a556044")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm.step"
+			(offset
+				(xyz 0.0000 0.0000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:SOD-123F"
 		(layer "F.Cu")
@@ -5828,6 +6026,17 @@
 			(uuid "ea2e11ae-78ad-4cae-9365-6f8c61d8e519")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/D_SOD-123F.step"
+			(offset
+				(xyz -0.0700 0.1000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:SOD-123F"
 		(layer "F.Cu")
@@ -5983,6 +6192,17 @@
 			(uuid "59033c0d-2abe-4d68-a2b5-beb091926383")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/D_SOD-123F.step"
+			(offset
+				(xyz -0.0700 0.1000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:SOD-123F"
 		(layer "F.Cu")
@@ -6138,6 +6358,17 @@
 			(uuid "2ded4823-8034-4054-9938-3a314d6d3ece")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/D_SOD-123F.step"
+			(offset
+				(xyz -0.0700 0.1000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:R_0402b"
 		(layer "F.Cu")
@@ -6259,9 +6490,9 @@
 			(uuid "a9a72348-bd2d-4d22-90f7-5d0d2f5ba3ef")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -6391,9 +6622,9 @@
 			(uuid "4e1dff75-7b4a-4f1f-9ef3-fedac72e3cae")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -6523,9 +6754,9 @@
 			(uuid "ed438aac-57d8-45c6-b466-1ecc7df829f4")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -6643,9 +6874,9 @@
 			(uuid "4744bc70-d5c9-4be1-bbbb-14b8df77f82e")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -6775,9 +7006,9 @@
 			(uuid "d42fec1f-0047-478a-8ef6-b286ca68a3c7")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -6907,9 +7138,9 @@
 			(uuid "99e65035-71fd-4b44-80a2-8c7359e0cbed")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -7027,9 +7258,9 @@
 			(uuid "5fe52b6f-6990-4ec8-b46d-8c50155fa9af")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -7160,9 +7391,9 @@
 			(uuid "f8cd2847-98ab-4f60-a388-0e3eec852251")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -7292,9 +7523,9 @@
 			(uuid "b5d046f3-6abd-4a31-8d29-3bb113073b1f")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -7424,9 +7655,9 @@
 			(uuid "55f63f6a-9ea7-4f61-a6ba-9c5920a0d13d")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -7556,9 +7787,9 @@
 			(uuid "06b26951-7d56-4d06-966e-394bcc0f7ecd")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -7676,9 +7907,9 @@
 			(uuid "13aa7310-d51d-4153-a184-8d57b917c1fb")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -7797,9 +8028,9 @@
 			(uuid "c2c7ee72-7da4-441c-8a6d-2c72293a0bf7")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -7930,9 +8161,9 @@
 			(uuid "174e7b04-ad07-467a-84ee-a27ebc2f143a")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -8063,9 +8294,9 @@
 			(uuid "4a5931e9-6b06-4ee9-8654-77489a8f03b6")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -8195,9 +8426,9 @@
 			(uuid "751927e0-0972-408e-991b-47659f590602")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -8327,9 +8558,9 @@
 			(uuid "88662437-1f25-45fb-b727-9231c05b08cb")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -8459,9 +8690,9 @@
 			(uuid "49ddb09d-d51e-49ad-abed-a7dec300224e")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -8591,9 +8822,9 @@
 			(uuid "f6462b85-c807-4ece-9de5-7ef235d27c41")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -8723,9 +8954,9 @@
 			(uuid "1f34aa25-c2f3-41c3-a09e-9e68ebce5a3d")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -8843,9 +9074,9 @@
 			(uuid "8d392356-a778-46c6-852a-359518dfd467")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -8975,9 +9206,9 @@
 			(uuid "c5e47f4c-0a45-4ff8-bd50-fa513505ca31")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -9095,9 +9326,9 @@
 			(uuid "4115977f-5a00-4382-a25f-f78a597b4bc6")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -9216,9 +9447,9 @@
 			(uuid "2759f0fe-ca54-4c7f-8112-01c3e09678f5")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -9336,9 +9567,9 @@
 			(uuid "9fc4f794-b8cb-4982-8bda-895028e4817c")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -9457,9 +9688,9 @@
 			(uuid "c1a844ca-e54d-4933-9685-85c047123796")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -9577,9 +9808,9 @@
 			(uuid "bb6c3340-5fcd-46f3-ac53-bbe73aabff4f")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -9698,9 +9929,9 @@
 			(uuid "5b766cf8-c54e-4ba9-99ac-61cc94a67ba1")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -9818,9 +10049,9 @@
 			(uuid "fa704c85-61ea-4c01-a697-646f702c49da")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -9950,9 +10181,9 @@
 			(uuid "2b3d8f60-2fa8-4d58-9b3a-80fc1f4a06ae")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -10082,9 +10313,9 @@
 			(uuid "d08eb1d6-3880-4d23-9e3b-d62e0a0a7ba3")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -10202,9 +10433,9 @@
 			(uuid "6e375a55-ab0e-4d16-9f03-a447eb0956d5")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -10334,9 +10565,9 @@
 			(uuid "c900cc6c-d93f-4983-8b60-a71f11d201cf")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -10466,9 +10697,9 @@
 			(uuid "a6acecd8-3f68-4b5b-aac1-462fbae324e8")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -10598,9 +10829,9 @@
 			(uuid "4f9e4a20-403b-442d-9824-26588f30546d")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -10743,9 +10974,9 @@
 			(uuid "2411a21e-507d-4f86-ab45-c3bb632dfa0b")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -10875,9 +11106,9 @@
 			(uuid "f9a10c38-2efe-47cf-a0df-53280d318afb")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -11007,9 +11238,9 @@
 			(uuid "fed618b2-dd23-4f83-90e8-3ffb14826972")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -11139,9 +11370,9 @@
 			(uuid "f66068f7-8742-47f4-bec6-86ba52924e53")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -11272,9 +11503,9 @@
 			(uuid "04ed2145-8ad7-45bb-bb9b-243e27bdc9e8")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -11405,9 +11636,9 @@
 			(uuid "96f552d7-7f45-4ef3-a778-d8949d89e35f")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -11537,9 +11768,9 @@
 			(uuid "601f4dfb-70cd-4216-9a5e-4897f3d97c8e")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -11670,9 +11901,9 @@
 			(uuid "069b4f8c-5665-46dc-9a59-98723db10080")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -11802,9 +12033,9 @@
 			(uuid "eaf24586-0318-49df-bd5b-e6af993c9795")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -11934,9 +12165,9 @@
 			(uuid "ad3d41c6-f22c-486a-a4d0-02f16b44cba0")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -12055,9 +12286,9 @@
 			(uuid "61e367e0-2f63-405d-ad8a-812b23a87f23")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -12187,9 +12418,9 @@
 			(uuid "bf93722e-75e7-48a5-8718-56c9ba3aa2dd")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -12308,9 +12539,9 @@
 			(uuid "9aa99d0c-57ab-46f3-bc01-2bebfd900918")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -12441,9 +12672,9 @@
 			(uuid "83cff62e-8ded-4f6e-a0ae-a45a5ad7bb4d")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -12573,9 +12804,9 @@
 			(uuid "30cb8a1c-1e2e-43c6-ad55-27fcfa622609")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -12705,9 +12936,9 @@
 			(uuid "166b5659-97e9-4833-97f4-9fb162ee629d")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -12837,9 +13068,9 @@
 			(uuid "d07b091e-936c-4622-9741-9309c9b3405b")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -12970,9 +13201,9 @@
 			(uuid "fc9cc24d-5e11-4dfd-a374-d7a2fd456f85")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -13115,9 +13346,9 @@
 			(uuid "a482227d-7718-4fcd-af46-ab3bc1abe71e")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -13247,9 +13478,9 @@
 			(uuid "59240bf6-d473-4842-9d79-74c84c7c7694")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -13379,9 +13610,9 @@
 			(uuid "37e8edab-b2b7-40a2-b8ea-9aa3b85526e2")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -13523,9 +13754,9 @@
 			(uuid "66e8b278-76be-46e4-929a-eb7d4115eb1d")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -13644,9 +13875,9 @@
 			(uuid "98880dba-842b-4b16-8b6f-b5185f7967ee")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -13788,9 +14019,9 @@
 			(uuid "fe12459b-831e-4014-9444-2657a47174c9")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -13942,6 +14173,17 @@
 			(uuid "664302f7-7248-4c4b-a135-65abc8ab84ac")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/Susumu_PAT1220.step"
+			(offset
+				(xyz 0.0000 0.0000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:PAT1220"
 		(layer "F.Cu")
@@ -14084,6 +14326,17 @@
 			(uuid "a6399418-4745-4b48-ba42-f463f1dd6196")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/Susumu_PAT1220.step"
+			(offset
+				(xyz 0.0000 0.0000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:MGA-25203"
 		(layer "F.Cu")
@@ -14530,6 +14783,17 @@
 			(uuid "99a0ec94-b918-42a0-9e29-13358bc48853")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm.step"
+			(offset
+				(xyz 0.0000 0.0000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:LED_0603"
 		(layer "F.Cu")
@@ -14691,9 +14955,9 @@
 			(uuid "581e7187-c5b0-45d6-8b65-f9e4d923aab5")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/LED_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -14863,9 +15127,9 @@
 			(uuid "d227cdff-a952-4a48-82f3-150c41bc3135")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/LED_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -15059,6 +15323,17 @@
 			(uuid "b354c905-8323-41bd-ad77-403b64382842")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/Oscillator_SMD_SeikoEpson_SG210-4Pin_2.5x2.0mm.step"
+			(offset
+				(xyz -0.0250 0.0375 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:FTG256"
 		(layer "F.Cu")
@@ -17503,6 +17778,17 @@
 			(uuid "29c4977b-f1f3-4ca0-89bc-92069d15ed90")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/BGA-256_17.0x17.0mm_Layout16x16_P1.0mm_Ball0.5mm_Pad0.4mm_NSMD.step"
+			(offset
+				(xyz 0.0000 0.0000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:EVP-AWBA2A"
 		(layer "F.Cu")
@@ -17706,6 +17992,17 @@
 			(uuid "499dded8-ffde-45d3-b428-d015e96ffb64")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/Panasonic_EVP-AWBA2A.step"
+			(offset
+				(xyz 0.0000 0.0000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:EJ508A"
 		(layer "F.Cu")
@@ -17872,6 +18169,17 @@
 			(uuid "8245d071-6446-4e3a-b7b1-ccf20fc76609")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/MPD_EJ508A.step"
+			(offset
+				(xyz 0.0000 0.0000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:DM3BT-DSF-PEJS"
 		(layer "F.Cu")
@@ -18186,6 +18494,17 @@
 			(uuid "a13d6831-f570-49a8-a3c9-9848057195d3")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/Hirose_DM3BT-DSF-PEJS.step"
+			(offset
+				(xyz 0.0000 0.0000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:DFN-8"
 		(layer "F.Cu")
@@ -18421,9 +18740,9 @@
 			(uuid "a33ef286-8e8b-40c5-bed3-46ea679a5c75")
 		)
 		(embedded_fonts no)
-		(model "Housings_DFN_QFN.3dshapes/DFN-8-1EP_2x2mm_Pitch0.5mm.wrl"
+		(model "${KIPRJMOD}/models/step/DFN-8-1EP_2x2mm_P0.5mm_EP0.6x1.2mm.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -18577,9 +18896,9 @@
 			(uuid "15811928-8981-4bb2-9f83-ea5705bbc67a")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -18733,9 +19052,9 @@
 			(uuid "b2e7d5f4-1d5b-405d-ad17-78ec45c91b7e")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -18889,9 +19208,9 @@
 			(uuid "649fda87-ebac-4b1f-9e55-f437522bc1de")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -19046,9 +19365,9 @@
 			(uuid "12295af4-17a3-451c-bced-af8835a999cb")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -19202,9 +19521,9 @@
 			(uuid "e50f2130-3fb2-4fb0-a184-eac99f70ad60")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -19359,9 +19678,9 @@
 			(uuid "e811cd6b-04ff-443a-bbee-bbc4a2f35477")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -19515,9 +19834,9 @@
 			(uuid "0b88c9bc-d676-490e-a9f7-b06aa645d710")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -19671,9 +19990,9 @@
 			(uuid "666b50f1-bba0-4788-9fa0-f6999a574d0b")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -19791,9 +20110,9 @@
 			(uuid "6b86ef75-3d3c-455a-9825-aed5c881603d")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -19911,9 +20230,9 @@
 			(uuid "d8246957-6cbe-4843-9985-924f9c115a47")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -20031,9 +20350,9 @@
 			(uuid "100a4206-0eae-41f5-9b17-32958f94662c")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -20151,9 +20470,9 @@
 			(uuid "3df9f3ab-9e2a-4bf3-b41b-cd30183c4478")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -20307,9 +20626,9 @@
 			(uuid "2311a6ea-ebcd-4f22-a9f8-1019d2aa286c")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -20463,9 +20782,9 @@
 			(uuid "74545887-ec76-4775-aaad-c02c2e3b8a33")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -20619,9 +20938,9 @@
 			(uuid "d2555145-5832-4955-a7d2-81f45acf47c4")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -20775,9 +21094,9 @@
 			(uuid "275cf626-7376-4a95-9dba-660474010b93")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -20931,9 +21250,9 @@
 			(uuid "3d0d7730-6c79-4183-bad7-6bfab0024e48")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -21087,9 +21406,9 @@
 			(uuid "0b2df1ce-11ce-44e2-88fe-db0a4e272e0d")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -21243,9 +21562,9 @@
 			(uuid "cfbfbe78-9b8f-4220-9d1a-c04e33ae7db3")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -21412,9 +21731,9 @@
 			(uuid "0b0c2d94-c8dd-4689-a9ff-bed8b1a69699")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -21569,9 +21888,9 @@
 			(uuid "0069c65c-0a6d-4ea4-ba71-93ca9c1fcea5")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -21701,9 +22020,9 @@
 			(uuid "5ef67b1b-0875-43f4-875c-247c2738641b")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -21833,9 +22152,9 @@
 			(uuid "7f8365a0-077a-47dc-94bf-e40dc3960228")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -21965,9 +22284,9 @@
 			(uuid "649d6bb2-9803-4995-9063-f042458979d6")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -22097,9 +22416,9 @@
 			(uuid "eb8a0f74-3ebe-4596-89df-f7362c6eb8d2")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -22253,9 +22572,9 @@
 			(uuid "f77cab66-46db-4217-b7f6-3291d0abc2bf")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -22409,9 +22728,9 @@
 			(uuid "e3ee721a-a7a9-48d3-8622-a63455573ff6")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -22529,9 +22848,9 @@
 			(uuid "88ce2365-3531-4b0d-8a7b-3aa0018c9475")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -22685,9 +23004,9 @@
 			(uuid "0aef99f5-eb70-4f06-bc74-6a9619487e5b")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -22841,9 +23160,9 @@
 			(uuid "4d1a11cd-3577-4427-b694-aba956f4ff8f")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -22997,9 +23316,9 @@
 			(uuid "93277768-dc29-4daa-b78f-d9c644f064f7")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -23153,9 +23472,9 @@
 			(uuid "af55c7dc-5be2-4462-bbe7-5c6c588296b5")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -23309,9 +23628,9 @@
 			(uuid "86e4ee41-122d-46cf-856b-322d5c44744e")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -23465,9 +23784,9 @@
 			(uuid "511287a2-a184-4d42-95e6-bd114a405a8d")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -23621,9 +23940,9 @@
 			(uuid "4be5a335-2e3e-458b-9ef0-262b93ee6e4b")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -23777,9 +24096,9 @@
 			(uuid "5b0f6b8f-4837-48b3-96a1-71b8c68a1dcc")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -23933,9 +24252,9 @@
 			(uuid "c53a951a-bff7-4d8a-b974-0c3670f00437")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -24053,9 +24372,9 @@
 			(uuid "3b9bb472-b1dd-4f86-bd3b-5315cc42bef2")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -24174,9 +24493,9 @@
 			(uuid "8d74fff0-fda5-4a56-9cb9-c2d760576fd9")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -24330,9 +24649,9 @@
 			(uuid "50e65f9a-779d-4358-b6cf-dfadffbff001")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -24450,9 +24769,9 @@
 			(uuid "5e883f0d-cbff-496c-af04-bd788a38b265")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -24570,9 +24889,9 @@
 			(uuid "d8df12c2-f7a7-45d3-8383-0cb34ac213b9")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -24727,9 +25046,9 @@
 			(uuid "b48fcf40-16e7-4aca-aeeb-98466e85ac64")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -24883,9 +25202,9 @@
 			(uuid "a5530370-bc35-4163-9a0e-de34f6c5c192")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -25003,9 +25322,9 @@
 			(uuid "08419477-1094-4e8d-997b-ba6e79878b24")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -25123,9 +25442,9 @@
 			(uuid "9feb2069-8204-48f8-81f2-8f1e14c59558")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -25243,9 +25562,9 @@
 			(uuid "e467e2c6-7dd7-4856-a2bd-bb01fc1fa2df")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -25400,9 +25719,9 @@
 			(uuid "211e37dd-708c-47fd-bbac-776ee5b023cf")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -25556,9 +25875,9 @@
 			(uuid "a9db7d3d-3a79-4e09-90c7-32d58c43aa1f")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -25712,9 +26031,9 @@
 			(uuid "4b91efb8-e8c6-465e-8b78-6f614184aa25")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -25868,9 +26187,9 @@
 			(uuid "0486bf9e-a0d8-4253-9159-b3d033931e07")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -26024,9 +26343,9 @@
 			(uuid "e290860e-a61c-47ad-a110-b3538e5c9348")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -26180,9 +26499,9 @@
 			(uuid "e3ce6c90-f236-48ea-8165-404df3b57028")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -26336,9 +26655,9 @@
 			(uuid "d9fb507a-6075-400b-9d04-52a47aee7234")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -26492,9 +26811,9 @@
 			(uuid "24408b98-bdfe-4c02-826c-76caf0f9786a")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -26648,9 +26967,9 @@
 			(uuid "a8bd6618-3a95-4188-a72e-aeb744994625")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -26768,9 +27087,9 @@
 			(uuid "8a3cd90b-7eac-47d8-900e-aed544a81795")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -26925,9 +27244,9 @@
 			(uuid "083107b8-5826-4d74-aed2-c5fd5d418a66")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -27045,9 +27364,9 @@
 			(uuid "bc5d20df-509e-4bb1-88c8-051f57a078bf")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -27201,9 +27520,9 @@
 			(uuid "6fc47b39-71b0-480b-ab6d-598ee0da2289")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -27357,9 +27676,9 @@
 			(uuid "b6d05d25-50cd-4079-805a-5458537777d0")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -27513,9 +27832,9 @@
 			(uuid "9d7e45ef-b87e-4901-a43e-e35a0d918457")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -27670,9 +27989,9 @@
 			(uuid "fbea47e4-0368-41e9-b511-fffba616b94a")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -27826,9 +28145,9 @@
 			(uuid "7ee02bc8-e90b-4033-8770-4bce9eb20b1c")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -27982,9 +28301,9 @@
 			(uuid "68fa529f-7541-4a57-ae79-b81e404c76b7")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -28138,9 +28457,9 @@
 			(uuid "aefd88f3-3590-4312-ba14-38caa9322c3e")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -28282,9 +28601,9 @@
 			(uuid "a2cf7e17-9d00-4509-9a53-835f1d0a348e")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -28438,9 +28757,9 @@
 			(uuid "4ca6c53b-0055-43a7-939d-0cad092740a2")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -28594,9 +28913,9 @@
 			(uuid "5936f8c5-8c52-443b-8bce-add3bd94bf83")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -28762,9 +29081,9 @@
 			(uuid "bf48a512-128b-4db6-aae9-5e14aa8a7e05")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -28918,9 +29237,9 @@
 			(uuid "9fe7d147-dc70-45d7-80c9-451725870f1b")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -29074,9 +29393,9 @@
 			(uuid "566b3904-1868-4e0f-bf47-6a11584df784")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -29218,9 +29537,9 @@
 			(uuid "c4b4cd6e-ab71-4e27-a707-9a5e89ae2118")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -29338,9 +29657,9 @@
 			(uuid "f563c703-95b3-43a6-9e14-3fa9f90997d8")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -29458,9 +29777,9 @@
 			(uuid "31f00b92-93d1-438e-8ea6-24670849b56a")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -29614,9 +29933,9 @@
 			(uuid "f90377b4-6da7-4c87-bf83-5168e29dfa97")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -29770,9 +30089,9 @@
 			(uuid "5e0e0a39-f9da-4fdd-acb0-ca6f3703bcb7")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -29927,9 +30246,9 @@
 			(uuid "7f567e7a-d171-4f39-8abf-c9f6d1043101")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -30084,9 +30403,9 @@
 			(uuid "6bd98ea3-d7af-4d83-93f5-a8de5a8a8460")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -30205,9 +30524,9 @@
 			(uuid "14c4b531-b84f-4a56-b38f-9b568d3a912d")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -30325,9 +30644,9 @@
 			(uuid "4c265953-0a6f-4e3d-8ca6-d1e211c5f83e")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -30446,9 +30765,9 @@
 			(uuid "d9c77cb6-3ac7-4e95-8e08-f10312c66d17")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -30602,9 +30921,9 @@
 			(uuid "cf3d4511-4185-4109-a37d-78763b5043c6")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -30758,9 +31077,9 @@
 			(uuid "7e2da872-715e-4d01-aca0-fabfdbf6dc5c")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -30878,9 +31197,9 @@
 			(uuid "15775876-463f-44cc-8db1-dd36f4f22015")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -30998,9 +31317,9 @@
 			(uuid "9a48ff30-3ee1-477f-a5ed-13dfe916314c")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -31119,9 +31438,9 @@
 			(uuid "458c8937-b3ed-414d-bcfc-9cdec90eedb7")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -31240,9 +31559,9 @@
 			(uuid "5a9d2d93-2f49-4edd-b9a9-0e769c6029d8")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -31361,9 +31680,9 @@
 			(uuid "b7d47b6a-13e6-4ff4-aa7f-05f28bf9fa64")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -31518,9 +31837,9 @@
 			(uuid "4fa332b0-1cbe-4fcb-bfae-3e018327d459")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -31675,9 +31994,9 @@
 			(uuid "495d2d6f-fcb9-461b-a4b6-d8306d8a0a26")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -31832,9 +32151,9 @@
 			(uuid "52350125-35da-4259-a267-6835466ba1cf")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -31989,9 +32308,9 @@
 			(uuid "59376d08-1dd9-448d-96dd-09711a94d587")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -32145,9 +32464,9 @@
 			(uuid "44599966-ab87-4dde-b797-3a2ea2b49856")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -32302,9 +32621,9 @@
 			(uuid "e222d4df-4137-43c2-982f-dda4eebdcb59")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -32458,9 +32777,9 @@
 			(uuid "adb74174-077d-4a96-8640-6001b5f239ab")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -32614,9 +32933,9 @@
 			(uuid "a2553089-ce71-4747-9b20-f190559742af")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -32771,9 +33090,9 @@
 			(uuid "2013752a-f7ce-4b66-8858-69d081e30b37")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -32927,9 +33246,9 @@
 			(uuid "e68a890e-d304-4ef4-8370-b60639936dab")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -33084,9 +33403,9 @@
 			(uuid "f62ed20f-507e-48f5-a208-574159d0f7af")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -33204,9 +33523,9 @@
 			(uuid "d0ecb6a4-3228-4a5b-a925-d28d22d809b8")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -33324,9 +33643,9 @@
 			(uuid "d2500723-7e3f-41c9-97c8-37bd4f53e357")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -33481,9 +33800,9 @@
 			(uuid "4e608f86-9bb9-46aa-8ea9-8db4bc8486c5")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -33637,9 +33956,9 @@
 			(uuid "896011e3-b871-44a7-8d8b-a6590defe1e7")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -33793,9 +34112,9 @@
 			(uuid "40e8b6cc-ff59-47b0-a160-3b0dd1ab9350")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -33950,9 +34269,9 @@
 			(uuid "5f637e3c-9ade-400f-9822-c75c6f1691b9")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -34106,9 +34425,9 @@
 			(uuid "cfb3c5b2-b054-41f9-b79e-5ad760596180")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -34262,9 +34581,9 @@
 			(uuid "f119868f-1ec7-4e46-bd7a-7021a39cd4ad")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -34418,9 +34737,9 @@
 			(uuid "791e053f-b690-45ab-82cc-3db9d507236a")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -34574,9 +34893,9 @@
 			(uuid "df249ceb-fdad-4ec1-b304-2c00b0d91d11")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -34731,9 +35050,9 @@
 			(uuid "88b6af27-a2e7-4b5a-8872-c01753f187b6")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -34887,9 +35206,9 @@
 			(uuid "3fcf9f16-b7cd-4cee-9b83-fffd548b8a71")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -35043,9 +35362,9 @@
 			(uuid "5b86cd9a-cf13-4e6c-97bc-50b8c83ef62b")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -35199,9 +35518,9 @@
 			(uuid "d4a3232a-abbf-489c-8b59-7ab8fd37eece")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -35355,9 +35674,9 @@
 			(uuid "08fbbb08-a359-4735-92a9-9d514da58d26")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -35511,9 +35830,9 @@
 			(uuid "64981c7e-3be8-4975-b9ca-559c636cce09")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -35667,9 +35986,9 @@
 			(uuid "98883ebd-ae10-4214-b848-77e86d8f77be")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -35823,9 +36142,9 @@
 			(uuid "aca397fd-6e1c-4a36-920d-d0236658b6b7")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -35979,9 +36298,9 @@
 			(uuid "e5c7acb4-df75-460a-913c-42ed2750d6b9")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -36147,9 +36466,9 @@
 			(uuid "a76f1cd7-d255-4923-8268-c459a2868735")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -36303,9 +36622,9 @@
 			(uuid "f04165aa-d6c5-4ba0-87bd-fe2cb36bf51a")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -36459,9 +36778,9 @@
 			(uuid "94043488-a9f8-4a6a-a51b-09aa61683312")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -36615,9 +36934,9 @@
 			(uuid "52229a3e-ac83-4f5d-ae10-74bdceebd3e9")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -36783,9 +37102,9 @@
 			(uuid "ffe7446b-92a5-4c45-9da0-d9fefbe31da8")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -36939,9 +37258,9 @@
 			(uuid "e56c6acc-2739-44fc-8fa1-c7afcaa8c135")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -37108,9 +37427,9 @@
 			(uuid "016f749c-e1e6-4622-8afa-497b9ccaa515")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -37264,9 +37583,9 @@
 			(uuid "8fd4aa08-3880-4957-8e7a-166ee67d63a7")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -37433,9 +37752,9 @@
 			(uuid "fa16dfd8-8cd9-46a4-89c6-fe73e2942edf")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -37601,9 +37920,9 @@
 			(uuid "9ac615a9-70e1-41cf-b7d3-ec006dc3d007")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -37769,9 +38088,9 @@
 			(uuid "422c75f7-b066-4dfd-83d2-2e3cc31bde16")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -37937,9 +38256,9 @@
 			(uuid "16ddbe80-ad69-4b8f-be39-064d244e1c50")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -38105,9 +38424,9 @@
 			(uuid "6c635baa-3cc8-4429-bd51-3f11b38ac982")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -38261,9 +38580,9 @@
 			(uuid "59126247-d65b-4bdb-baa3-4ce32ae33fa8")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -38430,9 +38749,9 @@
 			(uuid "9dde7cb6-90d0-4d0b-bde3-1a30be393dd5")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -38587,9 +38906,9 @@
 			(uuid "c6494928-33ae-47ca-9c73-78dc669d134f")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -38743,9 +39062,9 @@
 			(uuid "f275e10f-aedf-4971-90c3-f337be6ab441")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -38899,9 +39218,9 @@
 			(uuid "012e222d-7267-4b35-ba78-fbca2ce9d258")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -39056,9 +39375,9 @@
 			(uuid "e515f90e-b794-4f07-80d9-76a9e2263393")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -39212,9 +39531,9 @@
 			(uuid "aad818d1-b786-4a8e-bbaa-33bdb493a5ee")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -39368,9 +39687,9 @@
 			(uuid "8ac4b32c-ca1b-40f3-afe6-44a9f1868b59")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -39524,9 +39843,9 @@
 			(uuid "52b2cda5-2fdd-4052-be34-2614d21baa81")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -39680,9 +39999,9 @@
 			(uuid "30720b9c-bd1c-4f39-8f4e-429463dd9761")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -39837,9 +40156,9 @@
 			(uuid "db71f324-ee15-4486-95f9-aa81408b2d89")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -39993,9 +40312,9 @@
 			(uuid "6e5398af-efe3-44aa-9c04-e4aee4dea6bf")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -40149,9 +40468,9 @@
 			(uuid "371caae8-5744-4127-9919-aaf9ff8baea2")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -40305,9 +40624,9 @@
 			(uuid "8204f631-f008-481e-900d-cf6c2b6658e1")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -40462,9 +40781,9 @@
 			(uuid "9db085fd-4a9c-47fe-a0d0-e1631afa8b53")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -40619,9 +40938,9 @@
 			(uuid "41deba79-c9ff-4946-94d3-c01a8e7db93a")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -40788,9 +41107,9 @@
 			(uuid "8c6b0464-2bc2-41a0-a10c-41724fb74013")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -40945,9 +41264,9 @@
 			(uuid "ea136199-7108-4615-a468-0c3c8a9e423b")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -41101,9 +41420,9 @@
 			(uuid "3313f5ee-39ea-4897-b587-df11f5a88159")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -41269,9 +41588,9 @@
 			(uuid "b5b08873-d9cd-477a-be2e-224b506fb845")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -41425,9 +41744,9 @@
 			(uuid "f6e2b740-b180-41b2-b059-27864fc5b68f")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -41581,9 +41900,9 @@
 			(uuid "719a74ce-3b4b-46d5-a0af-a5ace2e31d39")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -41738,9 +42057,9 @@
 			(uuid "87bee6f3-c4ee-462b-9e5c-dfe1ccad428c")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -41895,9 +42214,9 @@
 			(uuid "c44cb730-4e0d-4bf0-a95c-69de3c914001")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -42051,9 +42370,9 @@
 			(uuid "f39f2bae-aa74-4b01-9fa0-e129fba51afe")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -42208,9 +42527,9 @@
 			(uuid "39514e74-52c7-42c1-8ae2-7234d1b5e22d")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -42378,9 +42697,9 @@
 			(uuid "24e8ded4-f4f0-4b59-9d5a-e5a5907f35fa")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -42546,9 +42865,9 @@
 			(uuid "3914c3fa-b565-494b-84a2-e6e519bccf5b")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -42895,6 +43214,17 @@
 			(uuid "802a4cdb-3eea-4199-b2f3-b985252437d6")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/SMA_Amphenol_132289_EdgeMount.step"
+			(offset
+				(xyz 0.0000 0.0000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:CONSMA003.062"
 		(layer "F.Cu")
@@ -43233,6 +43563,17 @@
 			(uuid "66c3f94b-d4bb-451e-a221-1b480595a026")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/SMA_Amphenol_132289_EdgeMount.step"
+			(offset
+				(xyz 0.0000 0.0000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:CONSMA003.062"
 		(layer "F.Cu")
@@ -43571,6 +43912,17 @@
 			(uuid "d4e2095e-9fac-4bba-bafb-3677eddcde55")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/SMA_Amphenol_132289_EdgeMount.step"
+			(offset
+				(xyz 0.0000 0.0000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:5400BL15B050E"
 		(layer "F.Cu")
@@ -43792,6 +44144,17 @@
 			(uuid "255866e0-4eb3-43fd-9e87-18a6dd959347")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/Balun_Johanson_0896BM15A0001.step"
+			(offset
+				(xyz 0.6500 0.9000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "fmcw3:5400BL15B050E"
 		(layer "F.Cu")
@@ -44014,6 +44377,17 @@
 			(uuid "026748d3-6693-44a3-9c62-2c9f066fc355")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/Balun_Johanson_0896BM15A0001.step"
+			(offset
+				(xyz 0.6500 0.9000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "fmcw3:5400BL15B050E"
 		(layer "F.Cu")
@@ -44236,6 +44610,17 @@
 			(uuid "316229af-a03a-47c2-bfd0-b2bbb4308321")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/Balun_Johanson_0896BM15A0001.step"
+			(offset
+				(xyz 0.6500 0.9000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "TO_SOT_Packages_SMD:SOT-353_SC-70-5"
 		(layer "F.Cu")
@@ -44482,9 +44867,9 @@
 			(uuid "e6e4aac7-0a6c-460d-98ed-ef3aea412e20")
 		)
 		(embedded_fonts no)
-		(model "${KISYS3DMOD}/TO_SOT_Packages_SMD.3dshapes/SOT-353_SC-70-5.wrl"
+		(model "${KIPRJMOD}/models/step/SOT-353_SC-70-5.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz -0.0225 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -45087,9 +45472,9 @@
 			(uuid "b8bdf59d-3b85-434c-b4ce-7025aa35a317")
 		)
 		(embedded_fonts no)
-		(model "${KISYS3DMOD}/Pin_Headers.3dshapes/Pin_Header_Straight_2x04_Pitch2.54mm_SMD.wrl"
+		(model "${KIPRJMOD}/models/step/PinHeader_2x04_P2.54mm_Vertical_SMD.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -45692,9 +46077,9 @@
 			(uuid "6eebbe95-1d4c-4dbe-9848-b2f37c9a359c")
 		)
 		(embedded_fonts no)
-		(model "${KISYS3DMOD}/Pin_Headers.3dshapes/Pin_Header_Straight_2x04_Pitch2.54mm_SMD.wrl"
+		(model "${KIPRJMOD}/models/step/PinHeader_2x04_P2.54mm_Vertical_SMD.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -46506,9 +46891,9 @@
 			(uuid "83becbcf-fbee-4b62-a922-86582db5bec2")
 		)
 		(embedded_fonts no)
-		(model "Housings_DFN_QFN.3dshapes/QFN-64-1EP_9x9mm_Pitch0.5mm.wrl"
+		(model "${KIPRJMOD}/models/step/QFN-64-1EP_9x9mm_P0.5mm_EP7.35x7.35mm.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz -0.0000 -0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -46968,9 +47353,9 @@
 			(uuid "4fb411d9-2711-4133-9061-ad430fa74289")
 		)
 		(embedded_fonts no)
-		(model "Housings_DFN_QFN.3dshapes/QFN-24-1EP_4x4mm_Pitch0.5mm.wrl"
+		(model "${KIPRJMOD}/models/step/QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -47312,9 +47697,9 @@
 			(uuid "e56af965-7f87-46d0-9ce7-ba4f61b2efb2")
 		)
 		(embedded_fonts no)
-		(model "Housings_DFN_QFN.3dshapes/DFN-S-8-1EP_6x5mm_Pitch1.27mm.wrl"
+		(model "${KIPRJMOD}/models/step/WDFN-8-1EP_6x5mm_P1.27mm_EP3.4x4mm.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -47612,9 +47997,9 @@
 			(uuid "bd6da3ea-fc1f-4a82-9417-ae5bc7887bb2")
 		)
 		(embedded_fonts no)
-		(model "Housings_DFN_QFN.3dshapes/DFN-8-1EP_3x3mm_Pitch0.5mm.wrl"
+		(model "${KIPRJMOD}/models/step/DFN-8-1EP_3x3mm_P0.5mm_EP1.66x2.38mm.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -47912,9 +48297,9 @@
 			(uuid "2bc6d148-517a-4855-9d6e-41cc06d08fb5")
 		)
 		(embedded_fonts no)
-		(model "Housings_DFN_QFN.3dshapes/DFN-8-1EP_3x3mm_Pitch0.5mm.wrl"
+		(model "${KIPRJMOD}/models/step/DFN-8-1EP_3x3mm_P0.5mm_EP1.66x2.38mm.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -48212,9 +48597,9 @@
 			(uuid "c2bf4f53-4f76-489c-bc0d-00500f465597")
 		)
 		(embedded_fonts no)
-		(model "Housings_DFN_QFN.3dshapes/DFN-8-1EP_3x3mm_Pitch0.5mm.wrl"
+		(model "${KIPRJMOD}/models/step/DFN-8-1EP_3x3mm_P0.5mm_EP1.66x2.38mm.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -48439,9 +48824,9 @@
 			(uuid "9d8d4efb-52c6-4e60-a845-94539f88d323")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_1210.wrl"
+		(model "${KIPRJMOD}/models/step/C_1210_3225Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -48666,9 +49051,9 @@
 			(uuid "a2d7f6a5-ef81-48ee-85ef-8e33fb712418")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_1206.wrl"
+		(model "${KIPRJMOD}/models/step/C_1206_3216Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -48893,9 +49278,9 @@
 			(uuid "c25ce3b0-7f65-4b6b-a0ec-d54f57e864bc")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_1206.wrl"
+		(model "${KIPRJMOD}/models/step/C_1206_3216Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -49120,9 +49505,9 @@
 			(uuid "d40f7963-c387-4d14-a6a7-2ffdb99f89d4")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_1206.wrl"
+		(model "${KIPRJMOD}/models/step/C_1206_3216Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -49276,9 +49661,9 @@
 			(uuid "9b2e8a48-a87a-41f9-9304-be3f24e9d958")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -49433,9 +49818,9 @@
 			(uuid "2451adb8-beb9-49ea-80e0-c2d8c62da20f")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -50174,9 +50559,9 @@
 			(uuid "5e4a7f14-33e5-4b55-9723-278c5d68bb34")
 		)
 		(embedded_fonts no)
-		(model "Housings_QFP.3dshapes/LQFP-64_10x10mm_Pitch0.5mm.wrl"
+		(model "${KIPRJMOD}/models/step/LQFP-64_10x10mm_P0.5mm.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -50330,9 +50715,9 @@
 			(uuid "0b9e6fe2-f8a5-47e7-81a2-c3cea7cadb59")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -51173,9 +51558,9 @@
 			(uuid "ef3522a7-6618-4bdb-8dea-199c2af05d3f")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -51329,9 +51714,9 @@
 			(uuid "b4ff20b0-6a00-4383-91d2-eb116fd7d58f")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -51587,9 +51972,9 @@
 			(uuid "5542a4ce-1436-4c35-afba-b2e75abbd6ac")
 		)
 		(embedded_fonts no)
-		(model "${KISYS3DMOD}/TO_SOT_Packages_SMD.3dshapes/SOT-353_SC-70-5.wrl"
+		(model "${KIPRJMOD}/models/step/SOT-353_SC-70-5.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz -0.0225 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -51744,9 +52129,9 @@
 			(uuid "46c838b7-3492-4e75-8c4f-d29599ac3d78")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -51864,9 +52249,9 @@
 			(uuid "ae237570-4c58-4ed0-8234-a4b50693ce19")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -52012,6 +52397,17 @@
 			(uuid "90f5a1b1-b173-445c-834a-21bca6f0ddfd")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/Crystal_SMD_2520-4Pin_2.5x2.0mm.step"
+			(offset
+				(xyz 0.8750 0.6500 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:DFN-8-1EP_2x2mm_Pitch0.5mm"
 		(layer "F.Cu")
@@ -52235,9 +52631,9 @@
 			(uuid "d90fb148-c298-4945-b553-aff6fccab716")
 		)
 		(embedded_fonts no)
-		(model "Housings_DFN_QFN.3dshapes/DFN-8-1EP_2x2mm_Pitch0.5mm.wrl"
+		(model "${KIPRJMOD}/models/step/DFN-8-1EP_2x2mm_P0.5mm_EP0.6x1.2mm.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -52469,9 +52865,9 @@
 			(uuid "221344bc-1fa7-4e61-aa40-82874bc48e81")
 		)
 		(embedded_fonts no)
-		(model "Housings_DFN_QFN.3dshapes/DFN-8-1EP_2x2mm_Pitch0.5mm.wrl"
+		(model "${KIPRJMOD}/models/step/DFN-8-1EP_2x2mm_P0.5mm_EP0.6x1.2mm.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -52626,9 +53022,9 @@
 			(uuid "eb48e45e-b001-4265-acdd-533fbc5da626")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -52782,9 +53178,9 @@
 			(uuid "e1dcb187-6afd-4160-a2bd-b651323d9205")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -52938,9 +53334,9 @@
 			(uuid "02862995-4998-4643-8147-16ea05df3dfe")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -53094,9 +53490,9 @@
 			(uuid "6ffe428b-beb6-49a1-b697-fe14614e8836")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -53318,6 +53714,17 @@
 			(uuid "bb978e50-f670-4ed9-b499-e0404a4d1191")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/SOT-23-5.step"
+			(offset
+				(xyz 0.9500 1.2675 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 90)
+			)
+		)
 	)
 	(footprint "fmcw3:C_0805b"
 		(layer "F.Cu")
@@ -53427,9 +53834,9 @@
 			(uuid "163cd134-b41d-4c29-a291-9fb028202153")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -53560,9 +53967,9 @@
 			(uuid "42e612d0-095e-4cb5-9136-a61f3642fc67")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -53693,9 +54100,9 @@
 			(uuid "c186f3e2-c8a2-46a5-b9b0-da14101c24e9")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -53826,9 +54233,9 @@
 			(uuid "50b329ab-c917-48ac-bb3f-e4b90a0b51e1")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -53958,9 +54365,9 @@
 			(uuid "c7ffa533-9906-4ad4-bda9-0403869286ef")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -54115,9 +54522,9 @@
 			(uuid "c8df8a5c-40c3-40db-8f42-22939eef969b")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -54271,9 +54678,9 @@
 			(uuid "636d7120-0fd6-4821-b6e5-2fe682063392")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -54428,9 +54835,9 @@
 			(uuid "467a88b8-9f14-4fc4-9733-beca3fdc996c")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -54585,9 +54992,9 @@
 			(uuid "d71ac310-7637-4dbd-acfc-224a33334e7f")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -54741,9 +55148,9 @@
 			(uuid "98bc4e96-94e9-411b-9a04-d2e9573e6522")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -54898,9 +55305,9 @@
 			(uuid "9f1eca57-3cd8-4693-bd89-010246edadbe")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -55018,9 +55425,9 @@
 			(uuid "54f87f28-36c5-436c-8f88-9f90ea9e94eb")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -55138,9 +55545,9 @@
 			(uuid "05d07650-2c57-4856-94e8-9cd1cec7dc40")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -55272,9 +55679,9 @@
 			(uuid "f4562751-557d-4a82-a29c-8c5b65cfa313")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -55406,9 +55813,9 @@
 			(uuid "5466b51d-3b35-46a9-8e96-236902dbd02e")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -55540,9 +55947,9 @@
 			(uuid "2c92b7ec-7212-4425-8dc0-3f89f63977ad")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -55674,9 +56081,9 @@
 			(uuid "784764e5-d2d4-4beb-a3e6-25ad9c7ce8ef")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -55808,9 +56215,9 @@
 			(uuid "56515d1f-caac-423e-99f3-bcfcc928c8a5")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -55942,9 +56349,9 @@
 			(uuid "15efee52-0711-427f-97b3-b2a61bfb2f5a")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -56076,9 +56483,9 @@
 			(uuid "5dd33ec3-97bf-4320-922b-d036a29c1800")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -56210,9 +56617,9 @@
 			(uuid "4ff21031-8234-4f64-a804-215e611e7a24")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -56344,9 +56751,9 @@
 			(uuid "4b603ac7-8116-4c24-8755-5c6fc4513af6")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -56478,9 +56885,9 @@
 			(uuid "c2fed0af-0deb-44fd-88e7-88cb8fb41b04")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -56612,9 +57019,9 @@
 			(uuid "dfeb9b69-6861-4234-a0f7-1cb3dadb78d3")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -56734,9 +57141,9 @@
 			(uuid "6e79c5e5-f004-4409-84b3-c7205124a3f9")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -56868,9 +57275,9 @@
 			(uuid "4614e396-5c91-4b12-9233-6c9528032bae")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -57002,9 +57409,9 @@
 			(uuid "52fae7d4-b2dc-4f28-ba9f-da4eb0bbc110")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -57136,9 +57543,9 @@
 			(uuid "2f12c5e0-fa2c-43e3-ae60-7cf099675090")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -57270,9 +57677,9 @@
 			(uuid "59b0d742-378d-4bcf-a435-bbc141e1be3a")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -57404,9 +57811,9 @@
 			(uuid "9df6a8bf-ccad-4268-99b1-90794672fa65")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -57538,9 +57945,9 @@
 			(uuid "663e98aa-d46f-4795-8d86-5306164eb9c2")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -57672,9 +58079,9 @@
 			(uuid "748f20a5-ffde-41f2-868e-148efbbc160a")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -57794,9 +58201,9 @@
 			(uuid "a15afc7a-1662-4515-9455-ad33b0e73432")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -57928,9 +58335,9 @@
 			(uuid "42d29df4-235a-4c32-a27e-18dd6aac07bc")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -58062,9 +58469,9 @@
 			(uuid "39159ddd-67ec-4092-8a24-bb04ab671d1b")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -58196,9 +58603,9 @@
 			(uuid "69c82b59-b0bd-4a8c-96a4-7c2829a1e10d")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -58330,9 +58737,9 @@
 			(uuid "f6575600-d085-4823-876c-20bb600d4ce5")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -58464,9 +58871,9 @@
 			(uuid "9944401e-fc9a-44e2-8526-ce772fd4c162")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -58598,9 +59005,9 @@
 			(uuid "69567cfb-d0ed-421a-b502-bda9bed6e8e4")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -58732,9 +59139,9 @@
 			(uuid "402fa578-aecd-4ff9-a7d8-a6ed4f36b7c2")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -58866,9 +59273,9 @@
 			(uuid "27238910-206d-413d-aa9e-49b9bb9f9431")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -59000,9 +59407,9 @@
 			(uuid "7c0cd139-900d-4b9d-82cc-694d1b93d6a2")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -59134,9 +59541,9 @@
 			(uuid "8d526554-b45f-47a8-b11c-ac6cacb0617a")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -59268,9 +59675,9 @@
 			(uuid "3940f9b7-9873-4131-81c7-b1ccf0f8653a")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -59390,9 +59797,9 @@
 			(uuid "f15bbea4-4935-48f2-9990-940f8029f389")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -59524,9 +59931,9 @@
 			(uuid "31c93758-f9cf-4ec4-bfe4-603d44b0abda")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -59658,9 +60065,9 @@
 			(uuid "a57e6b0a-7bd2-41c5-884d-d59461d8e628")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -59792,9 +60199,9 @@
 			(uuid "771186e7-b88d-4d2d-90b7-c1ecb09b7005")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -59926,9 +60333,9 @@
 			(uuid "57053745-2526-490b-9f5f-676547ba3f47")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -60060,9 +60467,9 @@
 			(uuid "6de09621-91c4-480c-874e-d64d6080515e")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -60194,9 +60601,9 @@
 			(uuid "daff8d5e-72c2-475f-bdfc-c6d7861d986c")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -60328,9 +60735,9 @@
 			(uuid "7dcbba7e-33fe-47c0-bcc9-d2261a1d268d")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -60462,9 +60869,9 @@
 			(uuid "c28f8955-0799-4789-8a4c-884a7f7dc074")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -60596,9 +61003,9 @@
 			(uuid "7bdf2484-73d1-41fe-977d-51932598ba4c")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -60730,9 +61137,9 @@
 			(uuid "5e047056-1db6-4488-83bd-e2483880b179")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -60864,9 +61271,9 @@
 			(uuid "3aca0998-93af-463d-9b7e-e6835d01f0c8")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -61022,9 +61429,9 @@
 			(uuid "fbd2b5de-3d90-4f58-a052-c66314975870")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -61180,9 +61587,9 @@
 			(uuid "f315285f-fbf8-42fc-902e-40873e7cb29c")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -61338,9 +61745,9 @@
 			(uuid "eeb3f3a8-d04c-488c-a480-b79265e5330d")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -61460,9 +61867,9 @@
 			(uuid "9a303e17-4195-4099-887a-8c8923085859")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -61618,9 +62025,9 @@
 			(uuid "9b464791-5654-4681-8020-cb160d4e1f73")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -61788,9 +62195,9 @@
 			(uuid "169252ff-8bbf-437c-bcdc-3fea3f1f0572")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -61910,9 +62317,9 @@
 			(uuid "baac61f9-8ff8-48bc-993b-a0026ba470cd")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -62068,9 +62475,9 @@
 			(uuid "4130e7ba-8a3d-4ffb-a62f-38d151fde680")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -62226,9 +62633,9 @@
 			(uuid "c4b79109-a541-4700-93ba-0d83918ec2ee")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -62384,9 +62791,9 @@
 			(uuid "28777bcc-4043-4b38-9566-425705add6cf")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -62542,9 +62949,9 @@
 			(uuid "79b17c23-4f35-4702-90bf-d3ac1b175498")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -62700,9 +63107,9 @@
 			(uuid "eb00432a-c249-473d-8607-616b653a7182")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -62858,9 +63265,9 @@
 			(uuid "50463031-ccbf-4bb3-acd9-2652bf964812")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -63016,9 +63423,9 @@
 			(uuid "7ec38b28-0fa5-4b75-ba5e-0cdc8c8bd938")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -63174,9 +63581,9 @@
 			(uuid "efce690d-e39e-472e-ad9d-ef05228de594")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -63332,9 +63739,9 @@
 			(uuid "90335a9f-a477-4068-a5ad-a0dfbc2bc4c5")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -63490,9 +63897,9 @@
 			(uuid "65812338-51db-406d-872d-ce56e4d37f91")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -63648,9 +64055,9 @@
 			(uuid "fbaec68b-a46a-41c1-807a-f01f68fdfb4b")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -63806,9 +64213,9 @@
 			(uuid "2ff53d04-c75a-4b98-85a3-4c458bf2b68f")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -63964,9 +64371,9 @@
 			(uuid "004efb91-443a-4c5d-ab2a-422275506753")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -64122,9 +64529,9 @@
 			(uuid "28be8f9b-8f65-4dd5-9409-28882462fed5")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -64280,9 +64687,9 @@
 			(uuid "78bb7144-8299-49d1-9488-0ca78ead3863")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -64438,9 +64845,9 @@
 			(uuid "dbd1bc75-20be-4f5c-a4f9-1b239b18b34e")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -64596,9 +65003,9 @@
 			(uuid "509b4be9-2794-414b-a645-263b6120925d")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -64754,9 +65161,9 @@
 			(uuid "18c94c40-e487-4841-a965-b8f59efb4d81")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -64912,9 +65319,9 @@
 			(uuid "b5412e20-46ad-4283-a8b1-5ef349bb8905")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -65070,9 +65477,9 @@
 			(uuid "11c02c04-bf17-4954-a09d-46d97eea73e5")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -65228,9 +65635,9 @@
 			(uuid "4c7c53a3-0574-409c-95f8-d78c23d0a41a")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -65386,9 +65793,9 @@
 			(uuid "c8902de5-e6bc-44f8-8ddf-7affed19afd6")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -65544,9 +65951,9 @@
 			(uuid "4f531c07-6b30-43bd-9593-ff0a87ce9fa5")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -65702,9 +66109,9 @@
 			(uuid "97537feb-49c7-4930-9824-354eb0702349")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -65860,9 +66267,9 @@
 			(uuid "2c3ede65-4801-4740-9301-bf17423d2e1c")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -66018,9 +66425,9 @@
 			(uuid "0ad2d919-0fc9-4101-b56f-61b53d8dbcc9")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -66176,9 +66583,9 @@
 			(uuid "4676d6b0-5bc2-4307-a7ee-d1a65a87207e")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -66334,9 +66741,9 @@
 			(uuid "e17eac15-2366-4f72-bf1c-950465e61e5b")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -66492,9 +66899,9 @@
 			(uuid "b371ad4c-2599-4c83-8e22-f54950731a9f")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -66650,9 +67057,9 @@
 			(uuid "d5c84321-545f-4fb0-9dc8-86e45f3184c4")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -66808,9 +67215,9 @@
 			(uuid "c8505035-22a0-49c5-9189-bedc10d10847")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -66966,9 +67373,9 @@
 			(uuid "1d4ae912-b1e6-4ed1-9e15-ad8eab89f360")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -67124,9 +67531,9 @@
 			(uuid "536a9016-429c-4614-8101-1826f6db7c58")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -67282,9 +67689,9 @@
 			(uuid "8690e701-de9a-43c7-97fa-28815727bd81")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -67440,9 +67847,9 @@
 			(uuid "cb29015f-203d-48cd-824a-a51926e505f2")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -67598,9 +68005,9 @@
 			(uuid "2344438f-b169-4722-932a-4a3aa746319b")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -67756,9 +68163,9 @@
 			(uuid "50dba5b3-afbf-4998-96f5-4f0606e1ef91")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -67914,9 +68321,9 @@
 			(uuid "c7159b29-a6b9-406b-b61e-55c9c792e054")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -68072,9 +68479,9 @@
 			(uuid "0f1d0dfb-6d89-425e-91c8-0fd7fb8f7b65")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -68230,9 +68637,9 @@
 			(uuid "bc69102e-b48b-4653-9a97-41f9d1036d8c")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -68388,9 +68795,9 @@
 			(uuid "a9c66aca-d645-4329-878c-078f717d0fcf")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -68546,9 +68953,9 @@
 			(uuid "ce070a07-a7c7-4f1d-bfe5-e6e28e4fe6ed")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -68704,9 +69111,9 @@
 			(uuid "3e6112b2-66d0-41b7-b07c-2f6c36dc5d40")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+		(model "${KIPRJMOD}/models/step/C_0603_1608Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -68862,9 +69269,9 @@
 			(uuid "5ba6db5a-ba24-4f8d-87bf-591efaa6ca9b")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -69020,9 +69427,9 @@
 			(uuid "b3446737-f714-4d09-9cba-30004ee7ea06")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -69178,9 +69585,9 @@
 			(uuid "774066b5-0342-45ed-89b6-21cf2ac9944b")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -69336,9 +69743,9 @@
 			(uuid "773ab707-df0a-423c-8c4d-a904464fedf9")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -69494,9 +69901,9 @@
 			(uuid "33ad2c79-ae5d-4462-a75b-9d8ab4d5c221")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -69652,9 +70059,9 @@
 			(uuid "3eb5c119-4a60-44e2-b813-fdcac7366079")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -69810,9 +70217,9 @@
 			(uuid "5657feb6-be39-439a-ae43-51593dae641a")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -69944,9 +70351,9 @@
 			(uuid "d0a7240c-9315-431b-94cf-ad0aa2e258f6")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -70102,9 +70509,9 @@
 			(uuid "223f770a-c2a0-4b2a-98f4-0095354b7ac5")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -70260,9 +70667,9 @@
 			(uuid "912ae29c-a22a-4340-8d23-3e58e68a65d8")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -70397,6 +70804,17 @@
 			(uuid "8c31f75f-a5a9-4ac4-80cf-c1c790d86271")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/step/SOT-416_EMT3.step"
+			(offset
+				(xyz 0.0000 0.0000 0.0000)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "fmcw3:R_0402b"
 		(layer "B.Cu")
@@ -70508,9 +70926,9 @@
 			(uuid "a4176169-de08-4c3e-a40b-54443c3ec167")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -70630,9 +71048,9 @@
 			(uuid "40049b1c-cbf5-4762-82c9-99e78e707086")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -70752,9 +71170,9 @@
 			(uuid "84ee7757-1a5e-4ebe-9056-ffd5ebcf81e3")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -70874,9 +71292,9 @@
 			(uuid "eca971c6-2492-4f53-8558-9aaef7d1aa3c")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -71032,9 +71450,9 @@
 			(uuid "9fd4e14e-0c3d-4cf1-90d3-9be0d7de8e1d")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -71154,9 +71572,9 @@
 			(uuid "0509285d-c15b-4906-a662-f513dca803a7")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -71276,9 +71694,9 @@
 			(uuid "92b2c607-973d-49d9-ab88-6cbc638bf418")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0805.wrl"
+		(model "${KIPRJMOD}/models/step/C_0805_2012Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -71410,9 +71828,9 @@
 			(uuid "6ac65e88-b68d-4b6c-8884-39221cf3f67f")
 		)
 		(embedded_fonts no)
-		(model "Resistors_SMD.3dshapes/R_0402.wrl"
+		(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -71532,9 +71950,9 @@
 			(uuid "a898ce3f-ccaa-4b98-a478-579671454ee3")
 		)
 		(embedded_fonts no)
-		(model "Capacitors_SMD.3dshapes/C_0402.wrl"
+		(model "${KIPRJMOD}/models/step/C_0402_1005Metric.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0.0000 0.0000 0.0000)
 			)
 			(scale
 				(xyz 1 1 1)

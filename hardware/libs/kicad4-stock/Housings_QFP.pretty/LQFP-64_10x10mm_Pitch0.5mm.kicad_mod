@@ -627,9 +627,9 @@
 		(uuid "4abf82cc-9179-4b6c-bb2b-533f0b39008c")
 	)
 	(embedded_fonts no)
-	(model "Housings_QFP.3dshapes/LQFP-64_10x10mm_Pitch0.5mm.wrl"
+	(model "${KIPRJMOD}/models/step/LQFP-64_10x10mm_P0.5mm.step"
 		(offset
-			(xyz 0 0 0)
+			(xyz 0.0000 0.0000 0.0000)
 		)
 		(scale
 			(xyz 1 1 1)

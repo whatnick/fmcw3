@@ -177,4 +177,15 @@
 		(uuid "efc62a71-61c9-4193-a838-b0e1f099cc63")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/step/Balun_Johanson_0896BM15A0001.step"
+		(offset
+			(xyz 0.6500 0.9000 0.0000)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 90)
+		)
+	)
 )

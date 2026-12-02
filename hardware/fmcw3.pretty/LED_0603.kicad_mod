@@ -144,9 +144,9 @@
 		(uuid "b6f42542-59a4-447f-b7e9-81cd97e581cb")
 	)
 	(embedded_fonts no)
-	(model "Capacitors_SMD.3dshapes/C_0603.wrl"
+	(model "${KIPRJMOD}/models/step/LED_0603_1608Metric.step"
 		(offset
-			(xyz 0 0 0)
+			(xyz 0.0000 0.0000 0.0000)
 		)
 		(scale
 			(xyz 1 1 1)

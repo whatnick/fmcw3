@@ -225,4 +225,15 @@
 		(uuid "28950ac3-9f7b-45cd-8642-dabc7151b96b")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/step/WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm.step"
+		(offset
+			(xyz 0.0000 0.0000 0.0000)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

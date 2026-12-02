@@ -166,4 +166,15 @@
 		(uuid "9fae7f2a-8185-45a2-811d-0f5e8e6b8eeb")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/step/Oscillator_SMD_SeikoEpson_SG210-4Pin_2.5x2.0mm.step"
+		(offset
+			(xyz -0.0250 0.0375 0.0000)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

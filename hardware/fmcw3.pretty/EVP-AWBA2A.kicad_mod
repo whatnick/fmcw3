@@ -146,4 +146,15 @@
 		(uuid "dece1e68-97af-4893-b662-c65914371e5a")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/step/Panasonic_EVP-AWBA2A.step"
+		(offset
+			(xyz 0.0000 0.0000 0.0000)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

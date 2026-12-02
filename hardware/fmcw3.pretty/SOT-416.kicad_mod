@@ -118,4 +118,15 @@
 		(uuid "d6d6cc00-73b9-47c8-be11-9c221c884a36")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/step/SOT-416_EMT3.step"
+		(offset
+			(xyz 0.0000 0.0000 0.0000)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

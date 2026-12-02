@@ -175,9 +175,9 @@
 		(uuid "e472c3ae-f337-48b4-bcdb-71c7db335760")
 	)
 	(embedded_fonts no)
-	(model "Capacitors_SMD.3dshapes/C_1206.wrl"
+	(model "${KIPRJMOD}/models/step/C_1206_3216Metric.step"
 		(offset
-			(xyz 0 0 0)
+			(xyz 0.0000 0.0000 0.0000)
 		)
 		(scale
 			(xyz 1 1 1)

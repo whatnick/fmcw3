@@ -106,4 +106,15 @@
 		(uuid "ad972a3a-f60d-4159-8cba-51c1044d370a")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/step/Bourns_SRR6040A.step"
+		(offset
+			(xyz 0.0000 0.0000 0.0000)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

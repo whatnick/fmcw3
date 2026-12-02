@@ -266,9 +266,9 @@
 		(uuid "dfe31132-b703-4516-9fd0-4464d629a2f3")
 	)
 	(embedded_fonts no)
-	(model "Housings_DFN_QFN.3dshapes/DFN-S-8-1EP_6x5mm_Pitch1.27mm.wrl"
+	(model "${KIPRJMOD}/models/step/WDFN-8-1EP_6x5mm_P1.27mm_EP3.4x4mm.step"
 		(offset
-			(xyz 0 0 0)
+			(xyz 0.0000 0.0000 0.0000)
 		)
 		(scale
 			(xyz 1 1 1)

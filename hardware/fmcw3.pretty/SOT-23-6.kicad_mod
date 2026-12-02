@@ -157,15 +157,15 @@
 		(uuid "ccce7d5f-2558-44a9-8f6f-d9e05df61404")
 	)
 	(embedded_fonts no)
-	(model "smd/SOT23_6.wrl"
+	(model "${KIPRJMOD}/models/step/SOT-23-6.step"
 		(offset
-			(xyz 0 0 0)
+			(xyz 0.0000 0.0000 0.0000)
 		)
 		(scale
-			(xyz 0.11 0.11 0.11)
+			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 0)
+			(xyz 0 0 90)
 		)
 	)
 )

@@ -104,9 +104,9 @@
 		(uuid "2da6088a-9f95-4934-a30b-647cc7ea3b2d")
 	)
 	(embedded_fonts no)
-	(model "Resistors_SMD.3dshapes/R_0402.wrl"
+	(model "${KIPRJMOD}/models/step/R_0402_1005Metric.step"
 		(offset
-			(xyz 0 0 0)
+			(xyz 0.0000 0.0000 0.0000)
 		)
 		(scale
 			(xyz 1 1 1)

@@ -124,4 +124,15 @@
 		(uuid "69e301bd-6261-41a7-93ad-c957f8bbd7a8")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/step/MPD_EJ508A.step"
+		(offset
+			(xyz 0.0000 0.0000 0.0000)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

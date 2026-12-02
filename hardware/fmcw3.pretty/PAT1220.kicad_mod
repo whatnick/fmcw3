@@ -99,4 +99,15 @@
 		(uuid "7653b45b-b93e-4c34-9f29-1d376b52e210")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/step/Susumu_PAT1220.step"
+		(offset
+			(xyz 0.0000 0.0000 0.0000)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

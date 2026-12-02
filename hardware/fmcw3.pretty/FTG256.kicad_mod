@@ -1892,4 +1892,15 @@
 		(uuid "f7fa4230-3e06-4ae5-81e9-c73a4840f709")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/step/BGA-256_17.0x17.0mm_Layout16x16_P1.0mm_Ball0.5mm_Pad0.4mm_NSMD.step"
+		(offset
+			(xyz 0.0000 0.0000 0.0000)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

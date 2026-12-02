@@ -260,4 +260,15 @@
 		(uuid "c0c5d7b2-52d4-42dd-95ba-1c460ec9b155")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/step/Hirose_DM3BT-DSF-PEJS.step"
+		(offset
+			(xyz 0.0000 0.0000 0.0000)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

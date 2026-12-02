@@ -708,9 +708,9 @@
 		(uuid "8dd99e35-4338-4763-a022-e258188fe6c4")
 	)
 	(embedded_fonts no)
-	(model "Housings_DFN_QFN.3dshapes/QFN-64-1EP_9x9mm_Pitch0.5mm.wrl"
+	(model "${KIPRJMOD}/models/step/QFN-64-1EP_9x9mm_P0.5mm_EP7.35x7.35mm.step"
 		(offset
-			(xyz 0 0 0)
+			(xyz -0.0000 -0.0000 0.0000)
 		)
 		(scale
 			(xyz 1 1 1)

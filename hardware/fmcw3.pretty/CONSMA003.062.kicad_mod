@@ -278,4 +278,15 @@
 		(uuid "76731230-ea19-42a2-b1d9-ed8a2bcd2694")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/step/SMA_Amphenol_132289_EdgeMount.step"
+		(offset
+			(xyz 0.0000 0.0000 0.0000)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

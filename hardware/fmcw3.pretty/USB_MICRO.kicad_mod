@@ -157,4 +157,15 @@
 		(uuid "573ab117-7d6c-407a-b744-c857fdf92cda")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/step/USB_Micro-B_Molex_47346-0001.step"
+		(offset
+			(xyz 0.0000 -1.4600 0.0000)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

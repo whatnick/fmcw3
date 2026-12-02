@@ -417,4 +417,15 @@
 		(uuid "b122f151-2d5b-4568-b1cf-86e23572da91")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/step/QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm.step"
+		(offset
+			(xyz 0.0000 -0.0004 0.0000)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 90)
+		)
+	)
 )

@@ -203,9 +203,9 @@
 		(uuid "b5471bcf-5529-4db4-a2b0-de2c91bfbb24")
 	)
 	(embedded_fonts no)
-	(model "${KISYS3DMOD}/TO_SOT_Packages_SMD.3dshapes/SOT-353_SC-70-5.wrl"
+	(model "${KIPRJMOD}/models/step/SOT-353_SC-70-5.step"
 		(offset
-			(xyz 0 0 0)
+			(xyz -0.0225 0.0000 0.0000)
 		)
 		(scale
 			(xyz 1 1 1)

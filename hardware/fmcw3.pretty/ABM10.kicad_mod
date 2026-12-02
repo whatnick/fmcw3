@@ -94,4 +94,15 @@
 		(uuid "5c34d9fc-2d89-45e5-8bfb-ff36c2709b7a")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/step/Crystal_SMD_2520-4Pin_2.5x2.0mm.step"
+		(offset
+			(xyz 0.8750 0.6500 0.0000)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

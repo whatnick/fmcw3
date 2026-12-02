@@ -170,4 +170,15 @@
 		(uuid "7c3ea119-24de-4a6f-9742-83cfb5028ac3")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/step/SOT-23-5.step"
+		(offset
+			(xyz 0.9500 1.2675 0.0000)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 90)
+		)
+	)
 )

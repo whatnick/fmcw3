@@ -102,4 +102,15 @@
 		(uuid "fd0e1288-aa4f-482b-8d8b-eddcfddb19e6")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/step/D_SOD-123F.step"
+		(offset
+			(xyz -0.0700 0.1000 0.0000)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
