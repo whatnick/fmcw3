@@ -1,14 +1,105 @@
-(module XDFN-2 (layer F.Cu) (tedit 55A40369)
-  (fp_text reference REF** (at 0.475 1) (layer F.SilkS)
-    (effects (font (size 0.5 0.5) (thickness 0.125)))
-  )
-  (fp_text value XDFN-2 (at 0 -1.2) (layer F.Fab)
-    (effects (font (size 1 1) (thickness 0.15)))
-  )
-  (fp_line (start -0.2 0.4) (end -0.2 -0.4) (layer F.SilkS) (width 0.15))
-  (fp_line (start -0.2 -0.4) (end 1.4 -0.4) (layer F.SilkS) (width 0.15))
-  (fp_line (start 1.4 -0.4) (end 1.4 0.4) (layer F.SilkS) (width 0.15))
-  (fp_line (start 1.4 0.4) (end -0.2 0.4) (layer F.SilkS) (width 0.15))
-  (pad 2 smd rect (at 0 0) (size 0.385 0.69) (layers F.Cu F.Paste F.Mask))
-  (pad 1 smd rect (at 0.912 0) (size 1.035 0.69) (layers F.Cu F.Paste F.Mask))
+(footprint "XDFN-2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.475 1 0)
+		(layer "F.SilkS")
+		(uuid "10748e6c-fec7-4c4d-a92c-65028c4ee2dc")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.125)
+			)
+		)
+	)
+	(property "Value" "XDFN-2"
+		(at 0 -1.2 0)
+		(layer "F.Fab")
+		(uuid "c6b0bb8a-5370-4f9f-9f4e-166df0af00bb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f70d8403-08ed-439d-8abb-581209087c7c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c8b609c0-d629-47cf-a667-88f0de201582")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.2 -0.4)
+		(end 1.4 -0.4)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "56379bf3-c900-448c-bfa4-a37dc188b2a4")
+	)
+	(fp_line
+		(start -0.2 0.4)
+		(end -0.2 -0.4)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9b81da47-5bd0-41aa-8013-6bf9bfa4340f")
+	)
+	(fp_line
+		(start 1.4 -0.4)
+		(end 1.4 0.4)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5cde1501-65f3-4217-abb3-725453a41e3b")
+	)
+	(fp_line
+		(start 1.4 0.4)
+		(end -0.2 0.4)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e7073821-8d8e-4e13-9ae5-49e66024d024")
+	)
+	(pad "1" smd rect
+		(at 0.912 0)
+		(size 1.035 0.69)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "563312ee-de51-46db-a4f3-3f2699a763d9")
+	)
+	(pad "2" smd rect
+		(at 0 0)
+		(size 0.385 0.69)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "23196c2e-b291-4310-8029-cdeaea510922")
+	)
+	(embedded_fonts no)
 )

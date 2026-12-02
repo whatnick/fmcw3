@@ -1,9 +1,61 @@
-(module M3_hole (layer F.Cu) (tedit 55A24A2A)
-  (fp_text reference REF** (at 0.05 4) (layer F.SilkS)
-    (effects (font (size 1 1) (thickness 0.15)))
-  )
-  (fp_text value M3_hole (at 0 -4.175) (layer F.Fab)
-    (effects (font (size 1 1) (thickness 0.15)))
-  )
-  (pad 1 thru_hole circle (at 0 0) (size 6 6) (drill 3.15) (layers *.Cu *.Mask F.SilkS))
+(footprint "M3_hole"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.05 4 0)
+		(layer "F.SilkS")
+		(uuid "c12e8496-e1a7-4227-8c00-b58d4e5c43d7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "M3_hole"
+		(at 0 -4.175 0)
+		(layer "F.Fab")
+		(uuid "3422a81b-8f1e-4d92-8980-5cb5e3f58599")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1f124da6-d078-4627-984a-dc6578679eb3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f5caec41-09b3-4f61-8a98-b118b98110bc")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 6 6)
+		(drill 3.15)
+		(layers "*.Cu" "*.Mask" "F.SilkS")
+		(remove_unused_layers no)
+		(uuid "537aec4d-503b-49c0-b238-4368f5b28290")
+	)
+	(embedded_fonts no)
 )

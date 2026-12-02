@@ -1,3 +1,9 @@
 (fp_lib_table
-  (lib (name fmcw3)(type KiCad)(uri "$(KIPRJMOD)/fmcw3.pretty")(options "")(descr ""))
+  (version 7)
+  (lib (name "fmcw3")(type "KiCad")(uri "${KIPRJMOD}/fmcw3.pretty")(options "")(descr ""))
+  (lib (name "Capacitors_SMD")(type "KiCad")(uri "${KIPRJMOD}/libs/kicad4-stock/Capacitors_SMD.pretty")(options "")(descr "KiCad 4 stock footprints used on this board, exported from the board"))
+  (lib (name "Housings_DFN_QFN")(type "KiCad")(uri "${KIPRJMOD}/libs/kicad4-stock/Housings_DFN_QFN.pretty")(options "")(descr "KiCad 4 stock footprints used on this board, exported from the board"))
+  (lib (name "Housings_QFP")(type "KiCad")(uri "${KIPRJMOD}/libs/kicad4-stock/Housings_QFP.pretty")(options "")(descr "KiCad 4 stock footprints used on this board, exported from the board"))
+  (lib (name "Pin_Headers")(type "KiCad")(uri "${KIPRJMOD}/libs/kicad4-stock/Pin_Headers.pretty")(options "")(descr "KiCad 4 stock footprints used on this board, exported from the board"))
+  (lib (name "TO_SOT_Packages_SMD")(type "KiCad")(uri "${KIPRJMOD}/libs/kicad4-stock/TO_SOT_Packages_SMD.pretty")(options "")(descr "KiCad 4 stock footprints used on this board, exported from the board"))
 )

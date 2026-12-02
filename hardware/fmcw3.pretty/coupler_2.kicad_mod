@@ -1,17 +1,94 @@
-(module LOGO (layer F.Cu)
-  (at 0 0)
- (fp_text reference "G***" (at 0 0) (layer F.SilkS) hide
-  (effects (font (thickness 0.3)))
-  )
-  (fp_text value "LOGO" (at 0.75 0) (layer F.SilkS) hide
-  (effects (font (thickness 0.3)))
-  )
-  (fp_poly (pts (xy -8.335668 0.631834) (xy -8.014150 0.951466) (xy -1.002206 0.951466) (xy -0.682574 0.629948) (xy -0.682574 -1.365146) (xy 0.682573 -1.365146) (xy 0.682573 0.631834) (xy 1.004091 0.951466)
-     (xy 8.016035 0.951466) (xy 8.335667 0.629948) (xy 8.335667 -1.365146) (xy 8.997557 -1.365146) (xy 8.997557 1.075570) (xy -8.997557 1.075570) (xy -8.997557 -1.365146) (xy -8.335668 -1.365146)
-     (xy -8.335668 0.631834) )(layer F.Cu) (width  0.000000)
-  )
-  (fp_poly (pts (xy -0.972150 0.661889) (xy -8.025408 0.661889) (xy -8.025408 -1.365146) (xy -0.972150 -1.365146) (xy -0.972150 0.661889) )(layer F.Cu) (width  0.000000)
-  )
-  (fp_poly (pts (xy 8.025407 0.661889) (xy 0.972149 0.661889) (xy 0.972149 -1.365146) (xy 8.025407 -1.365146) (xy 8.025407 0.661889) )(layer F.Cu) (width  0.000000)
-  )
+(footprint "coupler_2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "G***"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "be877a3d-9c89-4f67-90b4-8d3a4c188462")
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3)
+			)
+		)
+	)
+	(property "Value" "LOGO"
+		(at 0.75 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d097e2db-9fbc-4349-88ab-21d7c2685a74")
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "87a20eb8-35db-4af5-b8e8-2aa236fe4fe0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "85d3036e-5953-4d6c-b5d6-0718454b702a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy -0.97215 0.661889) (xy -8.025408 0.661889) (xy -8.025408 -1.365146) (xy -0.97215 -1.365146) (xy -0.97215 0.661889)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "f5ca245c-311c-4c67-b535-8299c9bdd0d2")
+	)
+	(fp_poly
+		(pts
+			(xy 8.025407 0.661889) (xy 0.972149 0.661889) (xy 0.972149 -1.365146) (xy 8.025407 -1.365146) (xy 8.025407 0.661889)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "0711fa6b-e23b-4d1b-bff6-bf19ab5b9b99")
+	)
+	(fp_poly
+		(pts
+			(xy -8.335668 0.631834) (xy -8.01415 0.951466) (xy -1.002206 0.951466) (xy -0.682574 0.629948) (xy -0.682574 -1.365146)
+			(xy 0.682573 -1.365146) (xy 0.682573 0.631834) (xy 1.004091 0.951466) (xy 8.016035 0.951466) (xy 8.335667 0.629948)
+			(xy 8.335667 -1.365146) (xy 8.997557 -1.365146) (xy 8.997557 1.07557) (xy -8.997557 1.07557) (xy -8.997557 -1.365146)
+			(xy -8.335668 -1.365146) (xy -8.335668 0.631834)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "0e426739-8c65-47d4-b5ab-e45e737ae03f")
+	)
+	(embedded_fonts no)
 )

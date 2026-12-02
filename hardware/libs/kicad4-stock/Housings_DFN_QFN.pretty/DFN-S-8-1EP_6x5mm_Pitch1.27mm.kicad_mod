@@ -1,0 +1,280 @@
+(footprint "DFN-S-8-1EP_6x5mm_Pitch1.27mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "8-Lead Plastic Dual Flat, No Lead Package (MF) - 6x5 mm Body [DFN-S] (see Microchip Packaging Specification 00000049BS.pdf)")
+	(tags "DFN 1.27")
+	(property "Reference" "REF**"
+		(at -0.015 3.465 0)
+		(layer "F.SilkS")
+		(uuid "7aa0a120-ef0e-401c-9dc7-a031e6c573e0")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.125)
+			)
+		)
+	)
+	(property "Value" "DFN-S-8-1EP_6x5mm_Pitch1.27mm"
+		(at 0 3.575 0)
+		(layer "F.Fab")
+		(uuid "fe2190a2-1925-463f-9937-19086f9c8e07")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.winbond.com/resource-files/w25q32jv%20revg%2003272018%20plus.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "118372b6-4dc7-4a07-989d-d538cae5ec63")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fc093e46-31a4-4e9a-af10-4d736119ff2c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.425 -2.65)
+		(end 2.25 -2.65)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e4dd9fc4-7b74-4d28-a305-b862b8c61813")
+	)
+	(fp_line
+		(start -2.25 2.65)
+		(end 2.25 2.65)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e991241b-5c9e-41dc-9843-863392ebadbe")
+	)
+	(fp_line
+		(start -3.6 -2.85)
+		(end -3.6 2.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "356b8137-ea0b-4a70-9c91-cf470aaec252")
+	)
+	(fp_line
+		(start -3.6 -2.85)
+		(end 3.6 -2.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "73ad183b-3ef2-42d0-9ead-0cf1da055798")
+	)
+	(fp_line
+		(start -3.6 2.85)
+		(end 3.6 2.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "29a9c525-03e3-4f5b-baa6-3e3031bb5d18")
+	)
+	(fp_line
+		(start 3.6 -2.85)
+		(end 3.6 2.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7b466b5b-c9c0-482e-b518-b1a606f3d5f4")
+	)
+	(fp_line
+		(start -3 -1.5)
+		(end -2 -2.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8e8bd174-a6a3-4456-ad98-d5706236b45d")
+	)
+	(fp_line
+		(start -3 2.5)
+		(end -3 -1.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ba9615c2-f76a-4698-bc97-d4ae5d862aae")
+	)
+	(fp_line
+		(start -2 -2.5)
+		(end 3 -2.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e724c605-12c7-4f7a-b0bc-4c2a6e6b66f9")
+	)
+	(fp_line
+		(start 3 -2.5)
+		(end 3 2.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1908da0f-2478-4c25-80e7-f0b5356f7199")
+	)
+	(fp_line
+		(start 3 2.5)
+		(end -3 2.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a1ef39cb-5d04-4a0a-97f7-93042923f16a")
+	)
+	(pad "1" smd oval
+		(at -2.8 -1.905)
+		(size 1.1 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9aa254a3-1ae3-4b33-b991-dde9d3ffdf92")
+	)
+	(pad "2" smd oval
+		(at -2.8 -0.635)
+		(size 1.1 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a61a9bfa-adc3-4543-8131-e35e2dc59244")
+	)
+	(pad "3" smd oval
+		(at -2.8 0.635)
+		(size 1.1 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "287d135b-a740-4100-b5c2-367690903171")
+	)
+	(pad "4" smd oval
+		(at -2.8 1.905)
+		(size 1.1 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9023b50c-762b-4547-b430-6fc9c3097b3a")
+	)
+	(pad "5" smd oval
+		(at 2.8 1.905)
+		(size 1.1 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e17a0963-2e04-45a3-9133-3d898b08a12b")
+	)
+	(pad "6" smd oval
+		(at 2.8 0.635)
+		(size 1.1 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b18e9e03-2a50-4a11-b124-e6b91918ab9d")
+	)
+	(pad "7" smd oval
+		(at 2.8 -0.635)
+		(size 1.1 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "178245b0-60b4-4683-b6e2-1f1a5401e234")
+	)
+	(pad "8" smd oval
+		(at 2.8 -1.905)
+		(size 1.1 0.45)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0a9154d2-2369-484b-ac25-2ae85a35230d")
+	)
+	(pad "9" smd rect
+		(at -0.6 -1.5375)
+		(size 1.2 1.025)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin_ratio -0.2)
+		(uuid "52e5101f-1dc9-4055-a4ca-96c345602787")
+	)
+	(pad "9" smd rect
+		(at -0.6 -0.5125)
+		(size 1.2 1.025)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin_ratio -0.2)
+		(uuid "bd4f53d0-fc9f-42c2-8cf6-21a8eb083efb")
+	)
+	(pad "9" smd rect
+		(at -0.6 0.512499)
+		(size 1.2 1.025)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin_ratio -0.2)
+		(uuid "92941842-2587-443b-8766-236f959530d2")
+	)
+	(pad "9" smd rect
+		(at -0.6 1.5375)
+		(size 1.2 1.025)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin_ratio -0.2)
+		(uuid "a94f2270-6316-4a76-ab15-5b633946b541")
+	)
+	(pad "9" smd rect
+		(at 0.6 -1.5375)
+		(size 1.2 1.025)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin_ratio -0.2)
+		(uuid "96cb7b69-8b9a-4d9a-a095-a2bb6a9aeefd")
+	)
+	(pad "9" smd rect
+		(at 0.6 -0.5125)
+		(size 1.2 1.025)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin_ratio -0.2)
+		(uuid "9696d6c1-700d-4b1f-8c6f-975c07a52919")
+	)
+	(pad "9" smd rect
+		(at 0.6 0.512499)
+		(size 1.2 1.025)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin_ratio -0.2)
+		(uuid "a7686310-7083-4fe6-8009-573bc8b42d29")
+	)
+	(pad "9" smd rect
+		(at 0.6 1.5375)
+		(size 1.2 1.025)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin_ratio -0.2)
+		(uuid "dfe31132-b703-4516-9fd0-4464d629a2f3")
+	)
+	(embedded_fonts no)
+	(model "Housings_DFN_QFN.3dshapes/DFN-S-8-1EP_6x5mm_Pitch1.27mm.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

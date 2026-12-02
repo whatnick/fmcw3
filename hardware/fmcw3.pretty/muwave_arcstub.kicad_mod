@@ -1,12 +1,73 @@
-(module muwave_arcstub (layer F.Cu) (tedit 55240D14)
-  (fp_text reference REF** (at 0 0.5) (layer F.SilkS)
-    (effects (font (size 1 1) (thickness 0.15)))
-  )
-  (fp_text value muwave_arcstub (at 0 -0.5) (layer F.Fab)
-    (effects (font (size 1 1) (thickness 0.15)))
-  )
-  (fp_poly (pts (xy 0 0) (xy 1.205453 -2.910221) (xy 0.947223 -3.004208) (xy 0.681785 -3.075332)
-    (xy 0.411158 -3.123051) (xy 0.137401 -3.147002) (xy -0.137401 -3.147002) (xy -0.411158 -3.123051)
-    (xy -0.681785 -3.075332) (xy -0.947223 -3.004208) (xy -1.205453 -2.910221) (xy 0 0)) (layer F.Cu) (width 0.15))
-  (pad 1 smd rect (at 0 0) (size 0.15 0.15) (layers F.Cu))
+(footprint "muwave_arcstub"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0.5 0)
+		(layer "F.SilkS")
+		(uuid "1923ede4-526e-4e91-94dd-662e4e017fa7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "muwave_arcstub"
+		(at 0 -0.5 0)
+		(layer "F.Fab")
+		(uuid "7d7fbe4a-e166-4d95-a84e-2e6bfbef301f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cfdbc050-a2fa-47f1-a190-9c64a5b798a6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3ab88515-db0f-4019-b2b8-36863906a573")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy 0 0) (xy 1.205453 -2.910221) (xy 0.947223 -3.004208) (xy 0.681785 -3.075332) (xy 0.411158 -3.123051)
+			(xy 0.137401 -3.147002) (xy -0.137401 -3.147002) (xy -0.411158 -3.123051) (xy -0.681785 -3.075332)
+			(xy -0.947223 -3.004208) (xy -1.205453 -2.910221) (xy 0 0)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "7ca41a41-d57c-4fdc-8d2d-0845b508012b")
+	)
+	(pad "1" smd rect
+		(at 0 0)
+		(size 0.15 0.15)
+		(layers "F.Cu")
+		(uuid "007b184d-f0fa-4410-9ab0-5b9f381ca5f6")
+	)
+	(embedded_fonts no)
 )
