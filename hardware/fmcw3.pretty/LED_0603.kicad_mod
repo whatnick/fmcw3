@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at 0 -1.9 0)
 		(layer "F.SilkS")
-		(uuid "2b91c697-8155-4c55-9fa2-edf62bb6c6de")
+		(uuid "7463ad16-e6e7-4bd9-ab54-9bc75d93371e")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 	(property "Value" "LED_0603"
 		(at 0 1.9 0)
 		(layer "F.Fab")
-		(uuid "5f71546a-7841-4e78-a3b5-41d9fc98ff05")
+		(uuid "1cf05364-c551-471f-85dc-507df79d95ed")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "eb5cd46a-750d-4021-84ee-4c42895a68e5")
+		(uuid "e257732f-9ff3-454d-8759-7dd9e3ab6b1e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +42,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7d7d5219-5789-4441-96bb-1424b72402e4")
+		(uuid "933b60d2-f985-452d-8d74-d1df88c03596")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,13 +53,13 @@
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -0.4 0.6)
-		(end 0.3 0)
+		(end 0.254347 0.03913)
 		(stroke
 			(width 0.15)
-			(type solid)
+			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "8ac3ba8a-356d-40a9-b963-66b1719322e4")
+		(uuid "72be1a38-3e00-4f85-a244-cfb21fc42f22")
 	)
 	(fp_line
 		(start -0.35 -0.6)
@@ -69,17 +69,17 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "3cde35d0-3558-4e6a-98f3-6bd2741e5955")
+		(uuid "b9769add-a985-43f7-a2cf-8e1059e93d91")
 	)
 	(fp_line
-		(start 0.3 0)
+		(start 0.254347 -0.03913)
 		(end -0.4 -0.6)
 		(stroke
 			(width 0.15)
-			(type solid)
+			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "5e658f40-c866-4169-86e9-c10ccd638098")
+		(uuid "d98f3910-4de7-4d45-be4f-8507239365d2")
 	)
 	(fp_line
 		(start 0.35 0.6)
@@ -89,59 +89,59 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "0ac45e50-869f-4b6f-9c77-9f7cb28501f6")
+		(uuid "d3d24b5b-c51f-4164-996b-5c8d5282ba05")
 	)
 	(fp_line
-		(start -1.45 -0.75)
-		(end -1.45 0.75)
+		(start -1.25 -0.48)
+		(end 1.25 -0.48)
 		(stroke
 			(width 0.05)
-			(type solid)
+			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "78a40a49-7052-47ac-b2c6-891d7a28966a")
+		(uuid "7d9a0266-26ad-4bc7-babf-98aa065fc420")
 	)
 	(fp_line
-		(start -1.45 -0.75)
-		(end 1.45 -0.75)
+		(start -1.25 0.48)
+		(end -1.25 -0.48)
 		(stroke
 			(width 0.05)
-			(type solid)
+			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "cbb9d1c7-6500-4b11-9bfb-42a6e76cbea9")
+		(uuid "71a1fa2d-1e61-45d2-89f1-e70395ba4e34")
 	)
 	(fp_line
-		(start -1.45 0.75)
-		(end 1.45 0.75)
+		(start 1.25 -0.48)
+		(end 1.25 0.48)
 		(stroke
 			(width 0.05)
-			(type solid)
+			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "0da81a39-7d93-4e6d-9726-bd75a609dec7")
+		(uuid "756ec8e7-9a03-4458-b937-aef8e37b5599")
 	)
 	(fp_line
-		(start 1.45 -0.75)
-		(end 1.45 0.75)
+		(start 1.25 0.48)
+		(end -1.25 0.48)
 		(stroke
 			(width 0.05)
-			(type solid)
+			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "6780777f-ead8-4200-9827-63406f27f6be")
+		(uuid "fd985b01-f7f0-4a27-8f60-fb5c0eaa61ed")
 	)
 	(pad "1" smd rect
 		(at -0.75 0)
 		(size 0.8 0.75)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "c843627d-f07e-4c49-a192-d5397cd8c0ef")
+		(uuid "8c556ad6-4824-4257-afb7-baab74ba65ff")
 	)
 	(pad "2" smd rect
 		(at 0.75 0)
 		(size 0.8 0.75)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "837f70ff-8990-46f3-b984-b2bf01030760")
+		(uuid "b6f42542-59a4-447f-b7e9-81cd97e581cb")
 	)
 	(embedded_fonts no)
 	(model "Capacitors_SMD.3dshapes/C_0603.wrl"
