@@ -1,0 +1,20 @@
+(version 1)
+
+# Project rules for the KiCad 10 migration of the 2017 fmcw3 board.
+# See tools/kicad10-drc/README.md for the rationale behind each rule.
+
+# Deliberate exposed copper over the RF section: board-level F.Mask openings
+# over the PA output, 15 dB coupler, filters and SMA feed microstrip
+# (x 202-218 mm). Bridging the RF line and the coplanar GND here is intended.
+(rule "fmcw3 RF mask openings"
+    (constraint bridged_mask)
+    (condition "A.Type == 'Graphic' && A.Layer == 'F.Mask'")
+    (severity ignore))
+
+# As-built 2017 placement: these 10 pairs sit closer than the
+# IPC-7351B least-density courtyards (0.10 mm excess) allow. The board was
+# built and assembled this way; pad clearances still pass.
+(rule "fmcw3 as-built dense placement"
+    (constraint courtyard_clearance)
+    (condition "(A.Reference == 'R68' && B.Reference == 'R67') || (A.Reference == 'R67' && B.Reference == 'R68') || (A.Reference == 'R4' && B.Reference == 'C7') || (A.Reference == 'C7' && B.Reference == 'R4') || (A.Reference == 'R12' && B.Reference == 'R11') || (A.Reference == 'R11' && B.Reference == 'R12') || (A.Reference == 'R12' && B.Reference == 'R9') || (A.Reference == 'R9' && B.Reference == 'R12') || (A.Reference == 'C104' && B.Reference == 'C101') || (A.Reference == 'C101' && B.Reference == 'C104') || (A.Reference == 'C71' && B.Reference == 'C70') || (A.Reference == 'C70' && B.Reference == 'C71') || (A.Reference == 'C71' && B.Reference == 'C72') || (A.Reference == 'C72' && B.Reference == 'C71') || (A.Reference == 'C119' && B.Reference == 'U29') || (A.Reference == 'U29' && B.Reference == 'C119') || (A.Reference == 'C5' && B.Reference == 'C214') || (A.Reference == 'C214' && B.Reference == 'C5') || (A.Reference == 'C169' && B.Reference == 'C84') || (A.Reference == 'C84' && B.Reference == 'C169')")
+    (severity ignore))
